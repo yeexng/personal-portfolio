@@ -4,7 +4,6 @@ This is my personal portfolio website, built with **React**, showcasing my profe
 
 🚀 **Live Demo:** [https://samyxng.vercel.app/](https://samyxng.vercel.app/)
 
-![Playwright Tests](https://github.com/yeexng/personal-portfolio/actions/workflows/playwright.yml/badge.svg)
 
 ## 🛠 Tech Stack
 
