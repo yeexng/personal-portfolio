@@ -7,102 +7,62 @@ import { useState, useEffect } from "react";
 
 const ProjectArray = [
   {
+    image: "/assets/Irelandinfo.png",
+    title: "Ireland Immigrant Information Hub (NEIC-Funded)",
+    link: "https://irelandinfo.ie/",
+    documentation:
+      "https://drive.google.com/drive/folders/1mkr5Zl8vLu_MiLb1s211qX5U3bsP2QqR?usp=sharing",
+    tags: [
+      "Project Governance",
+      "Grant Compliance (€5,000 NEIC)",
+      "Stakeholder Management",
+      "Public-Sector Reporting",
+      "Operations Delivery",
+    ],
+    about:
+      "Led end-to-end project governance and delivery for a €5,000 North East Inner City (NEIC) government-funded community initiative. Managed budget accountability, regulatory stakeholder reporting, web platform launch (irelandinfo.ie), public workshops, and a dedicated migrant support hotline.",
+  },
+  {
     image: "/assets/E2E.png",
-    title: "Portfolio E2E Automation Suite",
+    title: "Automated Quality & CI/CD Control Suite",
     link: "https://github.com/yeexng/personal-portfolio/actions",
     tags: [
       "Playwright",
       "TypeScript",
       "GitHub Actions (CI/CD)",
-      "E2E Testing",
-      "Test Automation",
+      "Control Testing",
+      "Workflow Automation",
     ],
     about:
-      "Designed and implemented a comprehensive E2E test automation suite for this React portfolio using Playwright and TypeScript. The suite is integrated into a GitHub Actions CI/CD pipeline to validate critical user journeys and ensure zero UI regressions on every deployment.",
-  },
-  {
-    image: "/assets/Irelandinfo.png",
-    title: "Ireland Immigrant Information Hub",
-    link: "https://irelandinfo.ie/",
-    documentation:
-      "https://drive.google.com/drive/folders/1mkr5Zl8vLu_MiLb1s211qX5U3bsP2QqR?usp=sharing",
-    tags: [
-      "Ireland Info",
-      "Newcomers Ireland",
-      "Immigrant Service Ireland",
-      "Project Management",
-      "NEIC",
-      "Volunteer Project",
-      "Immigrants",
-      "Cantonese in Ireland",
-    ],
-    about:
-      "This project focused on creating resources to support migrants in Ireland. My role included managing the development and implementation of irelandinfo.ie, a website providing key information, as well as coordinating information sessions and a support hotline.",
+      "Designed and implemented an automated control-testing suite using Playwright and TypeScript, integrated into a GitHub Actions CI/CD pipeline to validate critical user workflows, enforce quality gates, and prevent operational regressions on every deployment.",
   },
   {
     image: "/assets/Sauce&Spoon.png",
-    title: "Project Management Capstone Project : Sauce & Spoon",
+    title: "Enterprise Rollout & Risk Governance Capstone",
     tags: [
-      "Coursera",
       "Project Management",
-      "Capstone Project",
-      "Agile",
-      "Stakeholder Management",
-      "Timeline Planning",
-      "Restaurant Tech",
-      "Digital Transformation",
+      "Risk & Stakeholder Analysis",
+      "Agile Governance",
+      "Process Implementation",
     ],
     documentation:
       "https://drive.google.com/drive/folders/1NZ6MSn8TXJgLxWNqr6FFItsA-dthPJTX?usp=sharing",
     about:
-      "As part of the Google Project Management course capstone, I led a simulated project for Sauce & Spoon, a restaurant introducing a tabletop tablet ordering system. The project involved developing a project charter, stakeholder analysis, timeline, and implementation plan. I applied Agile methodology to ensure flexibility and stakeholder collaboration throughout the process.",
+      "Google Project Management Capstone: directed a structured operational rollout plan involving project charter creation, cross-functional stakeholder mapping, risk mitigation timelines, and Agile governance frameworks.",
   },
   {
     image: "/assets/Travelone.png",
-    title: "Travelone?",
+    title: "Full-Stack Architecture & Data Modeling (Travelone)",
     tags: [
-      "JavaScript",
       "TypeScript",
       "React",
-      "Redux",
-      "MongoDB",
-      "Vercel",
-      "Railway",
+      "Node.js",
+      "Database Design",
+      "System Architecture",
     ],
     documentation: "https://github.com/yeexng/Travelone_FE",
     about:
-      "A website designed mainly targeting single traveler who are seeking companionship and the opportunity to share memories with like-minded individuals. The app aims to connect solo travelers with compatible partners based on their interests, preferences, and travel plans. ",
-  },
-  {
-    image: "/assets/SpotifyClone.png",
-    title: "Spotify Clone",
-    tags: ["CSS", "React", "Redux", "API"],
-    documentation: "https://github.com/yeexng/U3_D15_soloProject_Spotify_2",
-    about:
-      "Project cloning the famous music app, which involves fetching music data from an API, implementing a search function and music player. ",
-  },
-  {
-    image: "/assets/MediumClone.png",
-    title: "Medium Clone",
-    tags: ["JavaScript", "CSS", "HTML", "Bootstrap"],
-    documentation: "https://github.com/yeexng/U2_D5_SoloProject_Medium_Clone",
-    about:
-      "In this project, I had clone the Medium.com website. Mainly focusing on Bootstrap practice.",
-  },
-
-  {
-    image: "/assets/Benchmark.png",
-    title: "Epicode Benchmark",
-    documentation: "https://github.com/yeexng/U1-BW-Benchmark",
-    tags: ["JavaScript", "CSS", "HTML"],
-    about: "Project cloning the Epicode benchmark system with result function.",
-  },
-  {
-    image: "/assets/NetflixClone.png",
-    title: "NetFlix Clone",
-    tags: ["node.js", "API", "CRUD", "JavaScript", "Bootstrap"],
-    documentation: "https://github.com/yeexng/U3_D5_Solo_Project_React_NetFlix",
-    about: "Clone of the famous streaming platform",
+      "Engineered a full-stack web application featuring structured user profile verification, preference-matching logic, and database integration—demonstrating end-to-end technical literacy in data schemas and system workflows.",
   },
 ];
 
@@ -140,8 +100,8 @@ const Projects = () => {
                 <h1 className="name mb-0">Sam YX Ng</h1>
               </Link>
               <p>
-                Quality Analyst | Aspiring Automation Engineer | Full Stack
-                Developer
+                Financial Crime & Compliance Specialist | LL.B. (Hons) | CAMS
+                Candidate | Risk Analytics
               </p>
             </div>
 
@@ -174,7 +134,10 @@ const Projects = () => {
                         key={posts.title}
                         className="content-secret-card my-masonry-grid_item p-1 mb-4"
                         onClick={() => {
-                          window.open(posts.link, "_blank");
+                          const targetUrl = posts.link || posts.documentation;
+                          if (targetUrl) {
+                            window.open(targetUrl, "_blank");
+                          }
                         }}
                       >
                         <Card className="card-no-border card-item">

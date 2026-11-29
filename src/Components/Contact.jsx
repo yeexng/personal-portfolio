@@ -1,11 +1,10 @@
-import { Link, useNavigate } from "react-router-dom";
+import { Link } from "react-router-dom";
 import { BsBoxArrowUpRight } from "react-icons/bs";
 import Particle from "./Particle";
 import Resume from "../SamNgCV.pdf";
 import "../Layout.css";
 
 const Contact = () => {
-  const navigate = useNavigate();
   return (
     <>
       {/* outer layer */}
@@ -21,8 +20,8 @@ const Contact = () => {
                 <h1 className="name mb-0">Sam YX Ng</h1>
               </Link>
               <p>
-                Quality Analyst | Aspiring Automation Engineer | Full Stack
-                Developer
+                Financial Crime & Compliance Specialist | LL.B. (Hons) | CAMS
+                Candidate | Risk Analytics
               </p>
             </div>
 

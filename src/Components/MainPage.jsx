@@ -19,8 +19,8 @@ const MainPage = () => {
                 <h1 className="name mb-0">Sam YX Ng</h1>
               </Link>
               <p>
-                Quality Analyst | Aspiring Automation Engineer | Full Stack
-                Developer
+                Financial Crime & Compliance Specialist | LL.B. (Hons) | CAMS
+                Candidate | Risk Analytics
               </p>
             </div>
             <TransitionGroup component={null}>
@@ -55,37 +55,41 @@ const MainPage = () => {
               <div className="my-intro">
                 <div className="my-intro-scroll">
                   <div className="about-me">
-                    I am a Quality Analyst with a rare dual perspective: <br />
-                    the analytical discipline of a Lawyer and the execution
-                    mindset of a Full-Stack Developer.
+                    I am a Compliance & Quality Analyst with a rare dual
+                    perspective: <br />
+                    the analytical discipline of a Lawyer and the data-driven
+                    execution mindset of a Technologist.
                   </div>
                   <br />
                   <div className="about-me">
-                    With an LLB background, I am trained to detect
-                    inconsistencies, assess risk, and reason through complex
-                    logical systems. I bring this rigor into software quality by
-                    pairing it with hands-on technical expertise in React,
-                    TypeScript, and Playwright, building scalable and reliable
-                    automation frameworks from the ground up.
+                    With an LL.B. (Hons) background and currently pursuing CAMS
+                    certification, I am trained to detect inconsistencies,
+                    assess regulatory risk, and navigate complex policy
+                    frameworks. Over 7 years supporting Tier-1 global tech
+                    operations, I have specialized in KYB/KYC onboarding audits,
+                    fraud investigation, and calibrating enforcement standards
+                    on high-risk edge cases.
                   </div>
                   <br />
                   <div className="about-me">
-                    I don’t approach quality as surface-level testing. I read
-                    the code, understand the architecture, and trace failures to
-                    their root causes. This allows me to design tests that are
-                    not only robust, but also meaningful to long-term system
-                    stability.
+                    I don’t approach compliance as surface-level box-ticking. I
+                    analyze underlying abuse patterns, trace systemic
+                    vulnerabilities to their root causes, and draft structured
+                    escalation reports that strengthen long-term operational
+                    controls.
                   </div>
                   <br />
                   <div className="about-me">
-                    My focus is on preventing defects, not just detecting
-                    them—leveraging automation, CI/CD pipelines, and thoughtful
-                    test design to help teams ship software with confidence.
+                    My focus is on proactive risk mitigation—leveraging SQL,
+                    data analytics, and custom AI/automation workflows to
+                    streamline surveillance, enhance detection accuracy, and
+                    support robust governance.
                   </div>
                   <br />
                   <div className="about-me">
-                    I am currently based in Ireland and open to opportunities in
-                    Test Automation and Quality Engineering.
+                    Based in Ireland with full EU/EEA work rights, I am open to
+                    opportunities in AML/Financial Crime Compliance, Fraud
+                    Investigation, and Risk Management.
                   </div>
                 </div>
               </div>

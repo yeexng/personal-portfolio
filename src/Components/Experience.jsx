@@ -31,65 +31,68 @@ const timeline = [
   {
     icon: workIcon,
     date: "Nov 2025 - Present",
-    title: "Quality Analyst",
-    place: "Covalen Solutions, Dublin (FB-onsite)",
-    desc: "Specializing in quality audits, content moderation, and escalation management for the EU region. Analyzing complex abuse trends across all policy verticals to improve detection accuracy and ensure strict SLA compliance.",
+    title: "Quality Analyst – Compliance & Risk Operations (Meta Project)",
+    place: "Covalen Solutions | Dublin, Ireland",
+    desc: "Executing independent quality audits on KYB (Business Verification) and KYC (User Identity Verification) onboarding workflows. Investigating complex fraud networks and high-risk policy violations, partnering directly with Meta FTEs on policy calibration, and leveraging SQL and custom LLM workflows to mitigate operational and financial crime risks.",
+  },
+  {
+    icon: schoolIcon,
+    date: "2026 - Present",
+    title: "Certified Anti-Money Laundering Specialist (CAMS) – Candidate",
+    place: "ACAMS",
+    desc: "Pursuing the global gold-standard certification in Anti-Money Laundering (AML), Counter-Terrorist Financing (CTF), KYC/CDD due diligence, sanctions compliance, and financial crime risk management.",
   },
   {
     icon: workIcon,
-    date: "Nov 2019 - Nov 2025",
-    title: "Community Operations Analyst",
-    place: "Covalen Solutions, Dublin (FB-onsite)",
-    desc: "Chinese Market Specialist and SPAM project",
+    date: "Dec 2019 - Nov 2025",
+    title: "Community Operations Analyst (Meta Project)",
+    place: "Covalen Solutions | Dublin, Ireland",
+    desc: "Executed high-volume account and entity reviews across global markets, identifying and mitigating fraud, identity impersonation, and coordinated abuse networks within strict SLAs. Conducted root-cause analysis on escalated edge cases and consistently exceeded quality KPIs, earning promotion to Quality Analyst.",
   },
   {
     icon: schoolIcon,
     date: "Jan 2025 - March 2025",
-    title: "Google Project Management : Professional Certificate",
+    title: "Google Project Management: Professional Certificate",
     place: "Coursera - Google",
-    desc: "The Google Project Management: Professional Certificate (Coursera) is a practical program covering the project lifecycle, Agile/Waterfall, and core project management functions from initiation to closure.",
+    desc: "Practical program covering project governance, lifecycle management, Agile/Waterfall methodologies, stakeholder alignment, and risk tracking from initiation to closure.",
   },
   {
     icon: schoolIcon,
     date: "Feb 2024 - July 2024",
     title: "Google Data Analytics Professional Certificate",
     place: "Coursera - Google",
-    desc: "Through the Google Data Analytics Professional Certificate, I gained skills across the data lifecycle, including data collection, cleaning, analysis, and visualization, using tools like SQL, spreadsheets and R programming.",
+    desc: "Gained hands-on skills across the data lifecycle—including data collection, cleaning, root-cause analysis, and visualization—using SQL, spreadsheets, and R programming.",
   },
   {
     icon: workIcon,
     date: "June 2023 - May 2024",
     title: "Volunteer Career Programme Project Manager",
-    place: "Cantonese in Ireland",
-    desc: "Main role is managing the development and implementation of a website, information sessions, and a hotline that will help migrants to start their lives in Ireland. Project is funded by the North East Inner City (NEIC) Programme Office.",
+    place: "Cantonese in Ireland (NGO) | Dublin, Ireland",
+    desc: "Managed a €5,000 North East Inner City (NEIC) government-funded community project (irelandinfo.ie), overseeing budget accountability, regulatory reporting, web platform delivery, public workshops, and a dedicated support hotline.",
   },
   {
     icon: schoolIcon,
     date: "Nov 2022 - May 2023",
-    title: "FullStack Developer BootCamp",
+    title: "Full Stack Web Development & Automation",
     place: "EPICODE",
-    desc: "Frontend Development using react, redux, bootstrap, HTML, CSS, and Backend Development using node.js, mongo, express.js",
+    desc: "Built technical foundations in React, TypeScript, Node.js, PostgreSQL/SQL, and end-to-end automated testing (Playwright & CI/CD), supporting data-driven workflow automation.",
   },
-
   {
     icon: schoolIcon,
     date: "Sep 2016 - May 2019",
-    title: "Bachelor of Laws - LLB Law",
+    title: "Bachelor of Laws – LL.B. (Hons)",
     place: "Griffith College Dublin",
-    desc: "Legal Studies, Irish Law, Civil Law and Criminal Law",
+    desc: "Legal Studies, Irish Law, Civil Law, Criminal Law, and regulatory statutory interpretation.",
   },
   {
     icon: schoolIcon,
     date: "May 2014 - Dec 2015",
     title: "GCE A-Level",
     place: "Taylor's College",
-    desc: "Mathematics, Economics, Law and Sociology",
+    desc: "Mathematics, Economics, Law, and Sociology.",
   },
   { icon: starIcon },
 ];
-
-// ...
-// ...
 
 const Experience = () => {
   return (
@@ -107,8 +110,8 @@ const Experience = () => {
                 <h1 className="name mb-0">Sam YX Ng</h1>
               </Link>
               <p>
-                Quality Analyst | Aspiring Automation Engineer | Full Stack
-                Developer
+                Financial Crime & Compliance Specialist | LL.B. (Hons) | CAMS
+                Candidate | Risk Analytics
               </p>
             </div>
 
